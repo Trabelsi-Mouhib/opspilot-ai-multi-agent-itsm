@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+langchain
+langchain-ollama
+langchain-chroma
+langgraph
+chromadb
+sentence-transformers
+pandas
+scikit-learn
+httpx
